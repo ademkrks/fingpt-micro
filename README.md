@@ -8,3 +8,4 @@ From-scratch PyTorch implementation of a decoder-only transformer for point-in-t
 pip install -e . --no-deps
 pytest -v
 ruff check src tests
+```
